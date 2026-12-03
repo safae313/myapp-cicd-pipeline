@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Mini Boutique{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="/">Mini Boutique</a>
+      <a href="/">Produits</a>
+      <a href="/cart">Panier</a>
+    </div>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>Mini Boutique · Démo locale</footer>
+</body>
+</html>

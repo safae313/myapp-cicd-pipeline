@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Produits · Mini Boutique{% endblock %}
+{% block content %}
+<section class="hero">
+  <span class="eyebrow">COLLECTION DU MOMENT</span>
+  <h1>Tout pour votre<br><span>espace de travail.</span></h1>
+  <p>Une sélection d'accessoires simples pour travailler confortablement.</p>
+  <a class="button" href="#catalogue">Découvrir les produits</a>
+</section>
+<section id="catalogue">
+  <div class="section-heading"><h2>Nos produits</h2><span>{{ products|length }} articles</span></div>
+  <div class="products">
+    {% for product in products %}
+    <article class="product">
+      <div class="product-icon">{{ ["⌨️","🖱️","🎧","🖥️","📷","💻"][loop.index0 % 6] }}</div>
+      <h3>{{ product.name }}</h3>
+      <p>{{ product.description }}</p>
+      <div class="product-bottom">
+        <strong>{{ "%.2f"|format(product.price) }} €</strong>
+        <form action="/add/{{ product.id }}" method="post"><button type="submit">Ajouter +</button></form>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Commande confirmée · Mini Boutique{% endblock %}
+{% block content %}
+<div class="success">
+  <div class="check">✓</div><span class="eyebrow">COMMANDE VALIDÉE</span>
+  <h1>Merci, {{ name }} !</h1>
+  <p>Votre commande <strong>#{{ order_id }}</strong> a bien été enregistrée.</p>
+  <p>Un email de confirmation (simulé) a été envoyé.</p>
+  <a class="button" href="/">Retour à la boutique</a>
+</div>
+{% endblock %}

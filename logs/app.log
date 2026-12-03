@@ -1,0 +1,146 @@
+2026-12-01 11:23:58,094 INFO WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.63.107:5000
+2026-12-01 11:23:58,094 INFO Press CTRL+C to quit
+2026-12-01 11:23:58,097 INFO  * Restarting with stat
+2026-12-01 11:23:59,193 WARNING  * Debugger is active!
+2026-12-01 11:23:59,215 INFO  * Debugger PIN: 113-278-986
+2026-12-01 11:24:23,424 INFO 127.0.0.1 - - [01/Dec/2026 11:24:23] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+2026-12-01 11:24:23,746 INFO 127.0.0.1 - - [01/Dec/2026 11:24:23] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:24:23,754 INFO 127.0.0.1 - - [01/Dec/2026 11:24:23] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:25:13,440 INFO Product 1 added to cart
+2026-12-01 11:25:13,441 INFO 127.0.0.1 - - [01/Dec/2026 11:25:13] "POST /add/1 HTTP/1.1" 302 -
+2026-12-01 11:25:13,450 INFO 127.0.0.1 - - [01/Dec/2026 11:25:13] "GET / HTTP/1.1" 200 -
+2026-12-01 11:25:13,538 INFO 127.0.0.1 - - [01/Dec/2026 11:25:13] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:25:13,552 INFO 127.0.0.1 - - [01/Dec/2026 11:25:13] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:25:18,386 INFO 127.0.0.1 - - [01/Dec/2026 11:25:18] "GET /cart HTTP/1.1" 200 -
+2026-12-01 11:25:18,459 INFO 127.0.0.1 - - [01/Dec/2026 11:25:18] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:25:18,481 INFO 127.0.0.1 - - [01/Dec/2026 11:25:18] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:25:22,990 INFO 127.0.0.1 - - [01/Dec/2026 11:25:22] "GET /checkout HTTP/1.1" 200 -
+2026-12-01 11:25:23,056 INFO 127.0.0.1 - - [01/Dec/2026 11:25:23] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:25:23,065 INFO 127.0.0.1 - - [01/Dec/2026 11:25:23] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:25:45,639 INFO Sending confirmation email to vous@gmail.com for order 1
+2026-12-01 11:25:47,640 INFO Confirmation email sent (simulated)
+2026-12-01 11:25:47,661 INFO 127.0.0.1 - - [01/Dec/2026 11:25:47] "POST /checkout HTTP/1.1" 200 -
+2026-12-01 11:25:47,823 INFO 127.0.0.1 - - [01/Dec/2026 11:25:47] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:25:47,836 INFO 127.0.0.1 - - [01/Dec/2026 11:25:47] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:26:08,324 INFO 127.0.0.1 - - [01/Dec/2026 11:26:08] "GET / HTTP/1.1" 200 -
+2026-12-01 11:26:08,399 INFO 127.0.0.1 - - [01/Dec/2026 11:26:08] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:26:08,434 INFO 127.0.0.1 - - [01/Dec/2026 11:26:08] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:26:13,667 INFO 127.0.0.1 - - [01/Dec/2026 11:26:13] "GET / HTTP/1.1" 200 -
+2026-12-01 11:26:13,703 INFO 127.0.0.1 - - [01/Dec/2026 11:26:13] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:26:13,724 INFO 127.0.0.1 - - [01/Dec/2026 11:26:13] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:26:16,186 INFO 127.0.0.1 - - [01/Dec/2026 11:26:16] "GET / HTTP/1.1" 200 -
+2026-12-01 11:26:16,330 INFO 127.0.0.1 - - [01/Dec/2026 11:26:16] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:26:16,375 INFO 127.0.0.1 - - [01/Dec/2026 11:26:16] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:26:19,624 INFO Product 1 added to cart
+2026-12-01 11:26:19,624 INFO 127.0.0.1 - - [01/Dec/2026 11:26:19] "POST /add/1 HTTP/1.1" 302 -
+2026-12-01 11:26:19,638 INFO 127.0.0.1 - - [01/Dec/2026 11:26:19] "GET / HTTP/1.1" 200 -
+2026-12-01 11:26:19,670 INFO 127.0.0.1 - - [01/Dec/2026 11:26:19] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:26:19,685 INFO 127.0.0.1 - - [01/Dec/2026 11:26:19] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:26:24,032 INFO 127.0.0.1 - - [01/Dec/2026 11:26:24] "GET /cart HTTP/1.1" 200 -
+2026-12-01 11:26:24,095 INFO 127.0.0.1 - - [01/Dec/2026 11:26:24] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:26:24,145 INFO 127.0.0.1 - - [01/Dec/2026 11:26:24] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:26:34,698 INFO 127.0.0.1 - - [01/Dec/2026 11:26:34] "GET /checkout HTTP/1.1" 200 -
+2026-12-01 11:26:34,747 INFO 127.0.0.1 - - [01/Dec/2026 11:26:34] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:26:34,756 INFO 127.0.0.1 - - [01/Dec/2026 11:26:34] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:26:59,745 INFO Sending confirmation email to vous@gmail.com for order 2
+2026-12-01 11:27:01,746 INFO Confirmation email sent (simulated)
+2026-12-01 11:27:01,747 INFO 127.0.0.1 - - [01/Dec/2026 11:27:01] "POST /checkout HTTP/1.1" 200 -
+2026-12-01 11:27:01,776 INFO 127.0.0.1 - - [01/Dec/2026 11:27:01] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:27:01,791 INFO 127.0.0.1 - - [01/Dec/2026 11:27:01] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-01 11:27:37,938 INFO 127.0.0.1 - - [01/Dec/2026 11:27:37] "GET / HTTP/1.1" 200 -
+2026-12-01 11:27:37,990 INFO 127.0.0.1 - - [01/Dec/2026 11:27:37] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-01 11:27:38,006 INFO 127.0.0.1 - - [01/Dec/2026 11:27:38] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-03 14:35:04,248 INFO WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.63.107:5000
+2026-12-03 14:35:04,249 INFO Press CTRL+C to quit
+2026-12-03 14:35:04,253 INFO  * Restarting with stat
+2026-12-03 14:35:05,513 WARNING  * Debugger is active!
+2026-12-03 14:35:05,539 INFO  * Debugger PIN: 113-278-986
+2026-12-03 14:36:08,841 INFO 127.0.0.1 - - [03/Dec/2026 14:36:08] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+2026-12-03 14:36:09,043 INFO 127.0.0.1 - - [03/Dec/2026 14:36:09] "GET /static/style.css HTTP/1.1" 200 -
+2026-12-03 14:36:09,052 INFO 127.0.0.1 - - [03/Dec/2026 14:36:09] "GET /favicon.ico HTTP/1.1" 404 -
+2026-12-03 14:36:25,254 INFO 127.0.0.1 - - [03/Dec/2026 14:36:25] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:36:25,299 INFO 127.0.0.1 - - [03/Dec/2026 14:36:25] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:36:27,232 INFO 127.0.0.1 - - [03/Dec/2026 14:36:27] "GET / HTTP/1.1" 200 -
+2026-12-03 14:36:27,292 INFO 127.0.0.1 - - [03/Dec/2026 14:36:27] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:37:20,793 INFO 127.0.0.1 - - [03/Dec/2026 14:37:20] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:37:20,836 INFO 127.0.0.1 - - [03/Dec/2026 14:37:20] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:37:22,859 INFO 127.0.0.1 - - [03/Dec/2026 14:37:22] "GET / HTTP/1.1" 200 -
+2026-12-03 14:37:22,901 INFO 127.0.0.1 - - [03/Dec/2026 14:37:22] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:00,323 INFO Product 2 added to cart
+2026-12-03 14:41:00,323 INFO 127.0.0.1 - - [03/Dec/2026 14:41:00] "POST /add/2 HTTP/1.1" 302 -
+2026-12-03 14:41:00,331 INFO 127.0.0.1 - - [03/Dec/2026 14:41:00] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:00,362 INFO 127.0.0.1 - - [03/Dec/2026 14:41:00] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:04,569 INFO Product 2 added to cart
+2026-12-03 14:41:04,569 INFO 127.0.0.1 - - [03/Dec/2026 14:41:04] "POST /add/2 HTTP/1.1" 302 -
+2026-12-03 14:41:04,581 INFO 127.0.0.1 - - [03/Dec/2026 14:41:04] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:04,617 INFO 127.0.0.1 - - [03/Dec/2026 14:41:04] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:05,923 INFO Product 2 added to cart
+2026-12-03 14:41:05,925 INFO 127.0.0.1 - - [03/Dec/2026 14:41:05] "POST /add/2 HTTP/1.1" 302 -
+2026-12-03 14:41:05,934 INFO 127.0.0.1 - - [03/Dec/2026 14:41:05] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:05,966 INFO 127.0.0.1 - - [03/Dec/2026 14:41:05] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:06,892 INFO Product 2 added to cart
+2026-12-03 14:41:06,894 INFO 127.0.0.1 - - [03/Dec/2026 14:41:06] "POST /add/2 HTTP/1.1" 302 -
+2026-12-03 14:41:06,904 INFO 127.0.0.1 - - [03/Dec/2026 14:41:06] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:06,937 INFO 127.0.0.1 - - [03/Dec/2026 14:41:06] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:08,088 INFO Product 2 added to cart
+2026-12-03 14:41:08,095 INFO 127.0.0.1 - - [03/Dec/2026 14:41:08] "POST /add/2 HTTP/1.1" 302 -
+2026-12-03 14:41:08,159 INFO 127.0.0.1 - - [03/Dec/2026 14:41:08] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:08,229 INFO 127.0.0.1 - - [03/Dec/2026 14:41:08] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:11,817 INFO Product 1 added to cart
+2026-12-03 14:41:11,817 INFO 127.0.0.1 - - [03/Dec/2026 14:41:11] "POST /add/1 HTTP/1.1" 302 -
+2026-12-03 14:41:11,829 INFO 127.0.0.1 - - [03/Dec/2026 14:41:11] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:11,855 INFO 127.0.0.1 - - [03/Dec/2026 14:41:11] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:15,281 INFO Product 1 added to cart
+2026-12-03 14:41:15,282 INFO 127.0.0.1 - - [03/Dec/2026 14:41:15] "POST /add/1 HTTP/1.1" 302 -
+2026-12-03 14:41:15,289 INFO 127.0.0.1 - - [03/Dec/2026 14:41:15] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:15,319 INFO 127.0.0.1 - - [03/Dec/2026 14:41:15] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:18,414 INFO 127.0.0.1 - - [03/Dec/2026 14:41:18] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:41:18,459 INFO 127.0.0.1 - - [03/Dec/2026 14:41:18] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:26,007 INFO 127.0.0.1 - - [03/Dec/2026 14:41:26] "GET /checkout HTTP/1.1" 200 -
+2026-12-03 14:41:26,047 INFO 127.0.0.1 - - [03/Dec/2026 14:41:26] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:41,284 INFO Sending confirmation email to vous@gmail.com for order 3
+2026-12-03 14:41:43,072 INFO Sending confirmation email to vous@gmail.com for order 4
+2026-12-03 14:41:43,284 INFO Confirmation email sent (simulated)
+2026-12-03 14:41:43,289 INFO 127.0.0.1 - - [03/Dec/2026 14:41:43] "POST /checkout HTTP/1.1" 200 -
+2026-12-03 14:41:43,605 INFO 127.0.0.1 - - [03/Dec/2026 14:41:43] "POST /checkout HTTP/1.1" 200 -
+2026-12-03 14:41:43,639 INFO 127.0.0.1 - - [03/Dec/2026 14:41:43] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:45,073 INFO Confirmation email sent (simulated)
+2026-12-03 14:41:45,074 INFO 127.0.0.1 - - [03/Dec/2026 14:41:45] "POST /checkout HTTP/1.1" 200 -
+2026-12-03 14:41:46,629 INFO 127.0.0.1 - - [03/Dec/2026 14:41:46] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:46,677 INFO 127.0.0.1 - - [03/Dec/2026 14:41:46] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:49,659 INFO 127.0.0.1 - - [03/Dec/2026 14:41:49] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:41:49,709 INFO 127.0.0.1 - - [03/Dec/2026 14:41:49] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:41:51,272 INFO 127.0.0.1 - - [03/Dec/2026 14:41:51] "GET / HTTP/1.1" 200 -
+2026-12-03 14:41:51,319 INFO 127.0.0.1 - - [03/Dec/2026 14:41:51] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:13,987 INFO 127.0.0.1 - - [03/Dec/2026 14:43:13] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:43:14,037 INFO 127.0.0.1 - - [03/Dec/2026 14:43:14] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:15,931 INFO 127.0.0.1 - - [03/Dec/2026 14:43:15] "GET / HTTP/1.1" 200 -
+2026-12-03 14:43:15,981 INFO 127.0.0.1 - - [03/Dec/2026 14:43:15] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:18,445 INFO 127.0.0.1 - - [03/Dec/2026 14:43:18] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:43:18,505 INFO 127.0.0.1 - - [03/Dec/2026 14:43:18] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:23,090 INFO 127.0.0.1 - - [03/Dec/2026 14:43:23] "GET / HTTP/1.1" 200 -
+2026-12-03 14:43:23,136 INFO 127.0.0.1 - - [03/Dec/2026 14:43:23] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:25,196 INFO Product 1 added to cart
+2026-12-03 14:43:25,197 INFO 127.0.0.1 - - [03/Dec/2026 14:43:25] "POST /add/1 HTTP/1.1" 302 -
+2026-12-03 14:43:25,205 INFO 127.0.0.1 - - [03/Dec/2026 14:43:25] "GET / HTTP/1.1" 200 -
+2026-12-03 14:43:25,238 INFO 127.0.0.1 - - [03/Dec/2026 14:43:25] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:29,778 INFO 127.0.0.1 - - [03/Dec/2026 14:43:29] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:43:29,827 INFO 127.0.0.1 - - [03/Dec/2026 14:43:29] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:44,777 INFO 127.0.0.1 - - [03/Dec/2026 14:43:44] "GET /checkout HTTP/1.1" 200 -
+2026-12-03 14:43:44,843 INFO 127.0.0.1 - - [03/Dec/2026 14:43:44] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:43:55,358 INFO Sending confirmation email to vous@gmail.com for order 5
+2026-12-03 14:43:57,366 INFO Confirmation email sent (simulated)
+2026-12-03 14:43:57,369 INFO 127.0.0.1 - - [03/Dec/2026 14:43:57] "POST /checkout HTTP/1.1" 200 -
+2026-12-03 14:43:57,399 INFO 127.0.0.1 - - [03/Dec/2026 14:43:57] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:44:00,077 INFO 127.0.0.1 - - [03/Dec/2026 14:44:00] "GET / HTTP/1.1" 200 -
+2026-12-03 14:44:00,129 INFO 127.0.0.1 - - [03/Dec/2026 14:44:00] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:44:01,786 INFO 127.0.0.1 - - [03/Dec/2026 14:44:01] "GET /cart HTTP/1.1" 200 -
+2026-12-03 14:44:01,838 INFO 127.0.0.1 - - [03/Dec/2026 14:44:01] "GET /static/style.css HTTP/1.1" 304 -
+2026-12-03 14:44:03,782 INFO 127.0.0.1 - - [03/Dec/2026 14:44:03] "GET / HTTP/1.1" 200 -
+2026-12-03 14:44:03,830 INFO 127.0.0.1 - - [03/Dec/2026 14:44:03] "GET /static/style.css HTTP/1.1" 304 -

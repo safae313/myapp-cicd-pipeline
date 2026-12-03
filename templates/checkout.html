@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Commande · Mini Boutique{% endblock %}
+{% block content %}
+<section class="page-head"><span class="eyebrow">DERNIÈRE ÉTAPE</span><h1>Finaliser la commande</h1></section>
+{% if error %}<div class="alert">{{ error }}</div>{% endif %}
+{% if items %}
+<div class="checkout-layout">
+  <form class="checkout-form" method="post">
+    <label>Nom complet<input name="name" required placeholder="Votre nom"></label>
+    <label>Email<input type="email" name="email" required placeholder="vous@example.com"></label>
+    <button class="button" type="submit">Confirmer la commande</button>
+  </form>
+  <aside class="summary"><h2>Résumé</h2>
+    {% for item in items %}
+    <div class="summary-row"><span>{{ item.product.name }} × {{ item.quantity }}</span><strong>{{ "%.2f"|format(item.subtotal) }} €</strong></div>
+    {% endfor %}
+    <div class="total"><span>Total</span><strong>{{ "%.2f"|format(total) }} €</strong></div>
+  </aside>
+</div>
+{% else %}
+<div class="empty"><p>Votre panier est vide.</p><a class="button" href="/">Retour à la boutique</a></div>
+{% endif %}
+{% endblock %}
