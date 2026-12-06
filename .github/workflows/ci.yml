@@ -1,6 +1,5 @@
+name: Flask Shop - CI DevSecOps
 
-name: Flask CI
-# le nom de l'action est "Flask CI"
 on:
   push:
     branches:
@@ -9,27 +8,46 @@ on:
   pull_request:
     branches:
       - main
-# on déclenche l'action sur les pushs et les pull requests vers la branche main et toutes les branches commençant par feature/
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
-# le premier job s'appelle "tests" et s'exécute sur un runner Ubuntu sur GitHub Actions 
-#en utilisant l'image Python 3.13 et installe les dépendances du projet avant d'exécuter les tests avec pytest.
-  tests:
-    name: Run Pytest
+  quality-and-security:
+    name: Tests and Security Scans
     runs-on: ubuntu-latest
 
     steps:
+      # Récupérer le code source
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
 
+      # Installer Python
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.13"
+          cache: pip
 
+      # Installer les dépendances
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      # Exécuter les tests
       - name: Run tests
         run: pytest -v
+
+      # Analyser le code Python
+      - name: Bandit security scan
+        run: bandit -r app.py celery_app.py tasks.py
+
+      # Détecter les secrets
+      - name: Gitleaks secret scan
+        uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
