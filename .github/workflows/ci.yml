@@ -1,0 +1,35 @@
+
+name: Flask CI
+# le nom de l'action est "Flask CI"
+on:
+  push:
+    branches:
+      - main
+      - feature/**
+  pull_request:
+    branches:
+      - main
+# on déclenche l'action sur les pushs et les pull requests vers la branche main et toutes les branches commençant par feature/
+jobs:
+# le premier job s'appelle "tests" et s'exécute sur un runner Ubuntu sur GitHub Actions 
+#en utilisant l'image Python 3.13 et installe les dépendances du projet avant d'exécuter les tests avec pytest.
+  tests:
+    name: Run Pytest
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -v
