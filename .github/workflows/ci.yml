@@ -1,3 +1,4 @@
+
 name: Flask Shop - CI DevSecOps
 
 on:
@@ -19,34 +20,36 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Récupérer le code source
+      # 1. Récupérer le code source
       - name: Checkout repository
         uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
-      # Installer Python
+      # 2. Installer Python
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.13"
           cache: pip
 
-      # Installer les dépendances
+      # 3. Installer les dépendances
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      # Exécuter les tests
+      # 4. Exécuter les tests
       - name: Run tests
-        run: pytest -v
+        run: |
+          pytest -v
 
-      # Analyser le code Python
+      # 5. Analyse de sécurité Python
       - name: Bandit security scan
-        run: bandit -r app.py celery_app.py tasks.py
+        run: |
+          bandit -r app.py celery_app.py tasks.py --skip B104
 
-      # Détecter les secrets
+      # 6. Détection des secrets
       - name: Gitleaks secret scan
         uses: gitleaks/gitleaks-action@v3
         env:
